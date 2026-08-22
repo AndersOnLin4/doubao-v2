@@ -1,3 +1,11 @@
+> [!WARNING]
+> **本仓库已归档（2026-08-22，只读，不再更新）。**
+> 全部有效内容已统一整理并入 **[andersonlin4-skills](https://github.com/AndersOnLin4/andersonlin4-skills)** ——12 个 skill、4 大分类、仅保留最新版本并完成一轮内容优化（失效路径修复、命名规范统一、元数据补齐、可移植化）。
+> 
+> 本仓库是豆包通道 v2 独立仓库；最新 v3 版本（更名 `doubao`）已收录于新仓库 `01-AI协作与委派\doubao`。
+
+---
+
 # doubao-v2
 
 一个 [DeepSeek Harness (DSH)](https://github.com/deepseek-ai) skill：通过 Windows UI 自动化驱动本机**豆包桌面客户端**（Doubao.exe）——不移动鼠标、不抢键盘焦点、不消耗 API Key。
